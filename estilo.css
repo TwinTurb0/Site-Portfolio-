@@ -1,0 +1,163 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    background-color: #e6f0fa; 
+    color: #333;
+}
+
+header {
+    background-color: #000000;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.layout {
+    display: flex;
+    flex: 1;
+}
+
+
+.navlateral { /* menu lateral */
+    width: 220px;
+    background-color: #000000;
+    padding-top: 20px;
+    flex-shrink: 0;
+    min-height: 100%;
+}
+
+.navlateral ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.navlateral a {
+    display: block;
+    padding: 14px;
+    text-decoration: none;
+    color: white;
+    border-bottom: 1px solid #2c3e50;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.navlateral a:hover {
+    background-color: #00000096;
+    padding-left: 25px;
+}
+
+
+.conteudo { /* conteudo da pagina */
+    flex: 1;
+    padding: 40px;
+    max-width: 1000px;
+    margin: auto;
+    line-height: 1.6;
+}
+
+
+.sobre .card-sobre { /* sobre mim*/
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+    gap: 20px;
+}
+
+.sobre .card-sobre .foto img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #00000096;
+}
+
+.sobre .card-sobre .texto {
+    flex: 1;
+}
+
+
+.formacao, .portfolio { /* borda nas páginas formação e portfolio */
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+
+footer { /* rodape */
+    background-color: #000000;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: auto;
+    font-size: 0.9rem;
+}
+
+
+form { /* formulario */
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+}
+
+label {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+input, textarea {
+    margin: 8px 0;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+button {
+    background-color: #00000096;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-top: 15px;
+}
+
+button:hover {
+    background-color: #00000096;
+}
+
+
+@media only screen and (max-width: 767px) { /* celulares */
+    .layout {
+        flex-direction: column;
+    }
+    .navlateral {
+        width: 100%;
+        border-right: none;
+        border-bottom: 2px solid #2c3e50;
+    }
+    .conteudo {
+        padding: 20px;
+    }
+    .sobre .card-sobre {
+        flex-direction: column;
+        text-align: center;
+    }
+}
